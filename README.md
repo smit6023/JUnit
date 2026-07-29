@@ -32,4 +32,4 @@ The goal of this project is to understand how unit testing works in Java and to 
 ## Author
 Smit Kapuriya
 
-**Smit Kapuriya**
+
